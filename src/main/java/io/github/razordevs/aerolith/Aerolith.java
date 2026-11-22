@@ -28,7 +28,8 @@ public class Aerolith {
     public static final Logger LOGGER = LogUtils.getLogger();
     public static final String MODID = "aerolith";
 
-    public Aerolith(ModContainer mod, IEventBus bus) {
+    public Aerolith(ModContainer mod) {
+        LOGGER.info("| Aerolith initializing... |");
         NeoForge.EVENT_BUS.addListener((ServerStoppedEvent event) -> AetherBiomeCoordinator.handleServerStopped());
         mod.registerConfig(ModConfig.Type.COMMON, AerolithConfig.COMMON_SPEC);
 

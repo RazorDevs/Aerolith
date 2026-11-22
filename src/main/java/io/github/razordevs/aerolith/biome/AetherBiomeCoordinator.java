@@ -39,8 +39,6 @@ public class AetherBiomeCoordinator extends BiomeCoordinator {
     }
 
     public static void handleServerStopped() {
-        registryManager = null;
-
         AETHER_STATE = null;
         ((DimensionBiomePlacementAccessor) AETHER).invokeServerStopped();
     }
